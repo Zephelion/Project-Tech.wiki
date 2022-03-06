@@ -1,1 +1,7 @@
-<p>Matching application that will help the user find a buddy with similiar fitness goals.</p>
+<h2>Ideas</h2>
+<ul>
+    <li>Platform where different gamers can find user of similiar interest to make a group</li>
+    <li>Application where by different user can trade mangas with each others</li>
+    <li>Matching application where sport lovers can match with each other so that they can train together</li>
+    <li>Food randomizer application</li>
+</ul>
