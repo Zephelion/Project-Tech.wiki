@@ -1,1 +1,1 @@
-Loading
+<p>Matching application that will help the user find a buddy with similiar fitness goals.</p>
