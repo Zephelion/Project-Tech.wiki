@@ -1,5 +1,4 @@
 # Requirements List
-<h2>Requirements</h2>
 <ul>
     <li>
         <strong>Must have: </strong> De gebruiker kunnen matchen met sportliefhebbers die dezelfde doeleinden hebben.
