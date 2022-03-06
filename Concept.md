@@ -5,3 +5,6 @@
     <li>Matching application where sport lovers can match with each other so that they can train together</li>
     <li>Food randomizer application</li>
 </ul>
+
+<h2>Decision</h2>
+<p>I ended up going for the sports application because i could easily identify myself with this idea and it also offers the most variety from all the ideas</p>
