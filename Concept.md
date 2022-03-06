@@ -13,5 +13,5 @@
 <p>Fitbud is an online matching application where different sport fanatics can find each other to train together. The idea of the app is that users with a similiar fitness goal have the possibility to train together.</p>
 <p>The links should provide more context for the application i am trying to build</p>
 
-<a href="https://github.com/Zephelion/Project-Tech/wiki/Job-Stories">Job Stories</a>
+<a href="https://github.com/Zephelion/Project-Tech/wiki/Job-Stories">Job Stories</a><br>
 <a href="https://github.com/Zephelion/Project-Tech/wiki/Requirements">Requirement List</a>
