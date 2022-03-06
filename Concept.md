@@ -10,4 +10,4 @@
 <p>I ended up going for the sports application because i could easily identify myself with this idea and it also offers the most variety from all the ideas</p>
 
 <h2>Concept Description</h2>
-<p>Loading...</p>
+<p>Fitbud is an online matching application where different sport fanatics </p>
