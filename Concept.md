@@ -11,3 +11,5 @@
 
 <h2>Concept Description</h2>
 <p>Fitbud is an online matching application where different sport fanatics can find each other to train together. The idea of the app is that users with a similiar fitness goal have the possibility to train together.</p>
+
+<a href="https://github.com/Zephelion/Project-Tech/wiki/Requirements">Requirement List</a>
