@@ -1,7 +1,7 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
+* [Ideas & Concept](https://github.com/Zephelion/Project-Tech/wiki/concept)
 * [Job Stories](https://github.com/Zephelion/Project-Tech/wiki/Job-Stories)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
+* [Requirements](https://github.com/Zephelion/Project-Tech/wiki/Requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
