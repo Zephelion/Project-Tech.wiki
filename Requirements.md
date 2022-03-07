@@ -1,4 +1,4 @@
-# Requirements List
+<p>I have set some requirements for building the application. By using the MosCow method i have categorized the most important requirements and placed them in a list</p>
 <ul>
     <li>
         <strong>Must have: </strong> De gebruiker kunnen matchen met sportliefhebbers die dezelfde doeleinden hebben.
