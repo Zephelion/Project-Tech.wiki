@@ -1,4 +1,6 @@
 <h2>List of deployment services</h2>
+<p>I have looked up some deployment services to use in order to host my application and i have listed them below. </p>
+
 
 <h2>Digital ocean</h2>
 <p align="center">
@@ -13,7 +15,7 @@
 
 <ul>
 <h3>Cons:x:</h3>
-<ul>
+<ul align="left">
     <li>Ui can be buggy</li>
     <li>Credits not loading</li>
 <ul>
