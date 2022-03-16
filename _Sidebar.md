@@ -6,7 +6,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/Zephelion/Project-Tech/wiki/Version-control#version-control)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
+* [Text Editor](https://github.com/Zephelion/Project-Tech/wiki/Text-editor)
 * [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
