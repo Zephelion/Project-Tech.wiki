@@ -7,8 +7,8 @@
 ## Configuration
 * [Version Control](https://github.com/Zephelion/Project-Tech/wiki/Version-control#version-control)
 * [Text Editor](https://github.com/Zephelion/Project-Tech/wiki/Text-editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
+* [Command Line](https://github.com/Zephelion/Project-Tech/wiki/Command-line)
+* [Coding standards](https://github.com/Zephelion/Project-Tech/wiki/Coding-standards)
 * [Linters](https://github.com/Zephelion/Project-Tech/wiki/linters)
 * [Deployment](https://github.com/Zephelion/Project-Tech/wiki/Deployment)
 ## Server-side
