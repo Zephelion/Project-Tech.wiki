@@ -9,8 +9,8 @@
 * [Text Editor](https://github.com/Zephelion/Project-Tech/wiki/Text-editor)
 * [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Linters](https://github.com/Zephelion/Project-Tech/wiki/linters)
+* [Deployment](https://github.com/Zephelion/Project-Tech/wiki/Deployment)
 ## Server-side
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
