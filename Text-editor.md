@@ -12,4 +12,4 @@
 <p>Visual studio code is a code editor redefined and optimized for building and debugging modern web and cloud applications. This IDE has a huge library of different extensions to use. This way you have the freedom to personalize your IDE to your liking</p>
 <h2>Extension list</h2>
 <p>The image below is a litle snippet of the extensions i have used for building the application.</p>
-<img src="images/extension.png" width="200">
+<img src="images/extension.png" width="500">
