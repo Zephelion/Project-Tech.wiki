@@ -2,7 +2,6 @@
 * [Ideas & Concept](https://github.com/Zephelion/Project-Tech/wiki/concept)
 * [Job Stories](https://github.com/Zephelion/Project-Tech/wiki/Job-Stories)
 * [Requirements](https://github.com/Zephelion/Project-Tech/wiki/Requirements)
-* [Interface](https://github.com/Zephelion/Project-Tech/wiki/Interface)
 * [Design & Styling](https://github.com/Zephelion/Project-Tech/wiki/Design)
 
 ## Configuration
