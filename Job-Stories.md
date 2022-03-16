@@ -4,4 +4,5 @@
     <li>Wanneer ik een specifieke body goal heb <strong>wil ik</strong> met mensen trainen die een soortgelijke doel hebben</li>
     <li>Wanneer ik met mijn buddy klaar ben met het sporten <strong>wil ik</strong> in contact met ze kunnen blijven , zodat ik vaker met ze kan sporten</li>
     <li>Wanneer het trainen met mijn buddy leuk is <strong>wil ik</strong> ze kunnen liken, zodat andere mensen kunnen zien, dat ze leuk zijn om mee te trainen</li>
+    <li>Wanneer ik klaar ben met het registreren <strong>wil ik</strong> een lijst van gebruikers kunnen zien :smile</li>
 </ul>
