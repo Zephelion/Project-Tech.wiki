@@ -1,1 +1,1 @@
-# Version Control
+<p>To keep my application updated i will be using github to push my commits as soon as possible</p>
