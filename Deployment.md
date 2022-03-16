@@ -13,11 +13,7 @@
 
 <ul>
 
-<h3>Cons:x:</h3>
-<ul>
-    <li>Ui can be buggy</li>
-    <li>Credits not loading</li>
-<ul>
+
 
 <h2>A2 hosting</h2>
 <p align="center">
