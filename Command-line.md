@@ -18,3 +18,4 @@ git commit -m
 git push
 git pull
 ```
+<p>To get an entire overview of all the commits i made click the link <a href="https://github.com/Zephelion/Project-Tech/commits/master" target="_blank">commits</a></p>
