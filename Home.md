@@ -16,7 +16,7 @@
 * [Command Line](https://github.com/Zephelion/Project-Tech/wiki/Command-line)
 * [Coding standards](https://github.com/Zephelion/Project-Tech/wiki/Coding-standards)
 * [Linters](https://github.com/Zephelion/Project-Tech/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Deployment](https://github.com/Zephelion/Project-Tech/wiki/Deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
