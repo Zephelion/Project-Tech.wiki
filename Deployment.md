@@ -36,3 +36,6 @@
     <li>Not made for rapid development</li>
     <li>Customer service can be quite slow</li>
 </ul>
+
+<h2>Decision</h2>
+<p>My preference goes towards <Strong>Digital ocean</Strong> because the free credit allows you keep your website up and running for a long time.</p>
