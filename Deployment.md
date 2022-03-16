@@ -1,5 +1,6 @@
 <h2>List of deployment services</h2>
 
+<h2>Digital ocean</h2>
 <p align="center">
     <img src="images/digital.png" width="300">
 </p>
