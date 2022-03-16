@@ -12,7 +12,6 @@
     <li>protection from ddos</li>
     <li>free credit for students</li>
     <li>good customer service</li>
-
 <ul>
 <h3>Cons:x:</h3>
 <ul align="left">
