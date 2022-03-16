@@ -11,9 +11,7 @@
     <li>User friendly for beginners</li>
 </ul>
 <h2>Most used command lines</h2>
+
 ```
 git add.
-git commit -m ""
-git push
-git pull
 ```
