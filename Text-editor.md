@@ -8,4 +8,4 @@
 </ol>
 <h2>Decision</h2>
 <p>Based on prior coding knowledge have i decided to stick with visual studio code</p>
-!(/images/visual.png)
+<img src="/images/visual.png">
