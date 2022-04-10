@@ -6,9 +6,44 @@
     <li>Webstorm:-1:</li>
     <li>Notepad++:grey_question:</li>
 </ol>
+<h2>Sublime text</h2>
+<p>This was one of the first IDES i used when startig program sublime has a nice colorfull look and its easy to bug in the only issue i have with sublime is that git integration can be glitchy sometimes</p>
+<h3>Pros:white_check_mark:</h3>
+<ul>
+    <li>nice color coding</li>
+    <li>works well with all programming languages</li>
+</ul>
+<h3>Cons:x:</h3>
+<ul>
+    <li>Git integration can be buggy sometimes</li>
+</ul>
+
+<h2>Webstorm</h2>
+<p>I have personally never worked with webstorm but i have seen that it is really good IDE that is optimized for Javascript. Due to the lack of experience with this IDE is it very hard for me to write a proper review so instead i looked online what other people have to say about this IDE</p>
+<h3>Pros:white_check_mark:</h3>
+<ul>
+    <li>Keeps up with the new tools</li>
+    <li>Optimized for Javascript</li>
+</ul>
+<h3>Cons:x:</h3>
+<ul>
+    <li>Takes a while to startup</li>
+</ul>
+
+<h2>Notepad++</h2>
+<p>Very first IDE I used its a really easy lightweight IDE that makes coding doable.</p>
+<h3>Pros:white_check_mark:</h3>
+<ul>
+    <li>Easy to use</li>
+</ul>
+<h3>Cons:x:</h3>
+<ul>
+    <li>Formatting can be annoying sometimes</li>
+</ul>
+
 <h2>Decision</h2>
 <p>Based on prior coding knowledge have i decided to stick with <strong>visual studio code</strong></p>
-<img src="images/visual.png">
+<img allign="center" src="images/visual.png">
 <p>Visual studio code is a code editor redefined and optimized for building and debugging modern web and cloud applications. This IDE has a huge library of different extensions to use. This way you have the freedom to personalize your IDE to your liking</p>
 <h2>Extension list</h2>
 <p>The image below is a litle snippet of the extensions i have used for building the application.</p>
