@@ -66,4 +66,5 @@
     <li>node-snippets</li>
     <li>DotENV</li>
     <li>vscode-icons</li>
+    <li>ESLint</li>
 </ul>
