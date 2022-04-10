@@ -7,6 +7,7 @@
     <li>Notepad++:grey_question:</li>
 </ol>
 <h2>Sublime text</h2>
+<img align="center" src="images/sublime.png" width="500">
 <p>This was one of the first IDES i used when startig program sublime has a nice colorfull look and its easy to bug in the only issue i have with sublime is that git integration can be glitchy sometimes</p>
 <h3>Pros:white_check_mark:</h3>
 <ul>
@@ -19,6 +20,7 @@
 </ul>
 
 <h2>Webstorm</h2>
+<img align="center" src="images/webstorm.png" width="500">
 <p>I have personally never worked with webstorm but i have seen that it is really good IDE that is optimized for Javascript. Due to the lack of experience with this IDE is it very hard for me to write a proper review so instead i looked online what other people have to say about this IDE</p>
 <h3>Pros:white_check_mark:</h3>
 <ul>
@@ -31,6 +33,7 @@
 </ul>
 
 <h2>Notepad++</h2>
+<img align="center" src="images/notepad++.png" width="500">
 <p>Very first IDE I used its a really easy lightweight IDE that makes coding doable.</p>
 <h3>Pros:white_check_mark:</h3>
 <ul>
