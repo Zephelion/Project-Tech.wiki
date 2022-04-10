@@ -4,3 +4,12 @@
     <img src="images/eslint.jpeg" width="350">
     <img src="images/jslint.jpg" width="300">
 </p>
+
+<ul>
+    <li>ESLint</li>
+    <li>JSLint</li>
+</ul>
+
+<h2>ESLint vs JSLint</h2>
+<p><strong>ESLint:</strong> The fully pluggable JavaScript code quality tool. A pluggable and configurable linter tool for identifying and reporting on patterns in JavaScript. Maintain your code quality with ease;</p>
+<p><strong>JSLint:</strong> A Code Quality Tool for Javascript. It is a static code analysis tool used in software development for checking if JavaScript source code complies with coding rules. It is provided primarily as a browser-based web application accessible through their domain, but there are also command-line adaptations.</p>
