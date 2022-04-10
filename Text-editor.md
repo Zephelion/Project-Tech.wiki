@@ -7,7 +7,9 @@
     <li>Notepad++:grey_question:</li>
 </ol>
 <h2>Sublime text</h2>
-<img align="center" src="images/sublime.png" width="300">
+<p align="center">
+    <img align="center" src="images/sublime.png" width="300">
+</p>
 <p>This was one of the first IDES i used when startig program sublime has a nice colorfull look and its easy to bug in the only issue i have with sublime is that git integration can be glitchy sometimes</p>
 <h3>Pros:white_check_mark:</h3>
 <ul>
@@ -20,7 +22,9 @@
 </ul>
 
 <h2>Webstorm</h2>
-<img align="center" src="images/webstorm.png" width="300">
+<p align="center">
+    <img align="center" src="images/webstorm.png" width="300">
+</p>
 <p>I have personally never worked with webstorm but i have seen that it is really good IDE that is optimized for Javascript. Due to the lack of experience with this IDE is it very hard for me to write a proper review so instead i looked online what other people have to say about this IDE</p>
 <h3>Pros:white_check_mark:</h3>
 <ul>
@@ -33,7 +37,9 @@
 </ul>
 
 <h2>Notepad++</h2>
+<p align="center">
 <img align="center" src="images/notepad++.png" width="300">
+</p>
 <p>Very first IDE I used its a really easy lightweight IDE that makes coding doable.</p>
 <h3>Pros:white_check_mark:</h3>
 <ul>
@@ -46,7 +52,9 @@
 
 <h2>Decision</h2>
 <p>Based on prior coding knowledge have i decided to stick with <strong>visual studio code</strong></p>
+<p align="center">
 <img align="center" src="images/visual.png">
+</p>
 <p>Visual studio code is a code editor redefined and optimized for building and debugging modern web and cloud applications. This IDE has a huge library of different extensions to use. This way you have the freedom to personalize your IDE to your liking</p>
 <h2>Extension list</h2>
 <p>The image below is a litle snippet of the extensions i have used for building the application.</p>
