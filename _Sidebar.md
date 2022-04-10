@@ -5,7 +5,6 @@
 * [Design & Styling](https://github.com/Zephelion/Project-Tech/wiki/Design)
 
 ## Configuration
-* [Version Control](https://github.com/Zephelion/Project-Tech/wiki/Version-control#version-control)
 * [Text Editor](https://github.com/Zephelion/Project-Tech/wiki/Text-editor)
 * [Command Line](https://github.com/Zephelion/Project-Tech/wiki/Command-line)
 * [Coding standards](https://github.com/Zephelion/Project-Tech/wiki/Coding-standards)
