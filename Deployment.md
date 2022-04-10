@@ -50,4 +50,10 @@
 <ul>
     <li>Poor support</li>
 </ul>
+<h2>Decision</h2>
+<p>For this project I have decided to use heroku for deployment. The Heroku cloud service platform is based on a managed container (called dynos within the Heroku paradigm) system. It has integrated data services and a powerful ecosystem for deploying and running modern applications. Heroku provides very helpful and comprehensive tutorials and documentation. Inside Heroku’s GitHub repository, users are able to find examples in all programming languages that Heroku supports.
+
+Heroku provides analogous tutorials for every supported programming language. Regardless of the differences in commands, development environments, servers, behavior, and compilers, the results of the tutorials are the same.
+
+This shows the simplicity of accessing and making the most of Heroku’s capabilities.</p>
 
