@@ -1,3 +1,5 @@
+<p>I have documented some coding standards below to ensure my code is written well and readable</p>
+
 <ul>
     <li>The opening curly braces of a code block should be on the same line as the opening statement.</li>
 </ul>
