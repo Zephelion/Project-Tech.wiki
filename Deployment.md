@@ -35,5 +35,19 @@
     <li>Customer service can be quite slow</li>
 </ul>
 
-<h2>Decision</h2>
-<p>My preference goes towards <Strong>Digital ocean</Strong> because the free credit allows you keep your website up and running for a long time.</p>
+<h2>Heroku</h2>
+<p align="center">
+<img src="images/heroku.png" width="300">
+</p>
+<h3>Pros:white_check_mark:</h3>
+<ul>
+    <li>Free deployment</li>
+    <li>Node.js friendly</li>
+    <li>continuous integration</li>
+</ul>
+
+<h3>Cons:x:</h3>
+<ul>
+    <li>Poor support</li>
+</ul>
+
