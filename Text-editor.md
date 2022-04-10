@@ -55,7 +55,15 @@
 <p align="center">
 <img align="center" width="300" src="images/visual.png">
 </p>
-<p>Visual studio code is a code editor redefined and optimized for building and debugging modern web and cloud applications. This IDE has a huge library of different extensions to use. This way you have the freedom to personalize your IDE to your liking</p>
+<p>Visual studio code is a code editor redefined and optimized for building and debugging modern web and cloud applications. This IDE has a huge library of different extensions to use. This way you have the freedom to personalize your IDE to your liking. Unlike many other code editors, Visual Studio Code has an in-built debugger, making the development flow less 'clicky' and maintains a single view with code debugger. This makes the process of bug tracking and code run-thoughts a lot easier and faster. You dont need mutiple screens to ru the different consoles and rearrange them each time you need to minimize something. Its built into the design and your desired workspace set up.</p>
+<p>In addition to this there is intelliSense built into the code editor. intelliSense is a form of predictive coding. With the addition of libraries/plugin extensions, you can build even futher with pre made boiler-plates</p>
 <h2>Extension list</h2>
-<p>The image below is a litle snippet of the extensions i have used for building the application.</p>
-<img src="images/extension.png" width="500">
+<p>While I was coding in Visual Studio Code I used a bunch of different extensions to make coding a litle bit easier.</p>
+<ul>
+    <li>Monokai Dark Sode</li>
+    <li>npm Intellisense</li>
+    <li>Sass</li>
+    <li>node-snippets</li>
+    <li>DotENV</li>
+    <li>vscode-icons</li>
+</ul>
