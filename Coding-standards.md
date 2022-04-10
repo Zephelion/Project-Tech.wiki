@@ -10,7 +10,7 @@
     }
 ```
 
-<p>avoid</p>
+<strong>avoid</strong>
 
 ```
 function someFunction()
