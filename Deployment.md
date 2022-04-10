@@ -12,14 +12,14 @@
     <li>free credit for students</li>
     <li>good customer service</li>
 <ul>
-<h3>Cons:x:</h3>
+<!-- <h3>Cons:x:</h3>
 <ul>
     <li>Ui can be buggy</li>
     <li>Credits not loading</li>
-<ul>
+<ul> -->
 
 
-<h2>A2 hosting</h2>
+<!-- <h2>A2 hosting</h2>
 <p align="center">
 <img src="images/a2.png" width="300">
 </p>
@@ -36,4 +36,4 @@
 </ul>
 
 <h2>Decision</h2>
-<p>My preference goes towards <Strong>Digital ocean</Strong> because the free credit allows you keep your website up and running for a long time.</p>
+<p>My preference goes towards <Strong>Digital ocean</Strong> because the free credit allows you keep your website up and running for a long time.</p> -->
