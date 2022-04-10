@@ -7,3 +7,15 @@
     // code block
     }
 ```
+
+<p>avoid</p>
+
+```
+function someFunction()
+
+{
+
+  // code block
+
+}
+```
