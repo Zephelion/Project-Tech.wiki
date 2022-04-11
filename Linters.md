@@ -12,4 +12,32 @@
 
 <h2>ESLint vs JSLint</h2>
 <p><strong>ESLint:</strong> The fully pluggable JavaScript code quality tool. A pluggable and configurable linter tool for identifying and reporting on patterns in JavaScript. Maintain your code quality with ease;</p>
-<p><strong>JSLint:</strong> A Code Quality Tool for Javascript. It is a static code analysis tool used in software development for checking if JavaScript source code complies with coding rules. It is provided primarily as a browser-based web application accessible through their domain, but there are also command-line adaptations.</p>
+<p><strong>JSLint:</strong> A Code Quality Tool for Javascript. It is a static code analysis tool used in software development for checking if JavaScript source code complies with coding rules. It is provided primarily as a browser-based web application accessible through their domain, but there are also command-line adaptations. The problem with JSLint is that you cant configure it to your liking. It enforce specific rules on the user where as ESLint gives you the freedom to configure it how you want.</p>
+
+<h3>Winner</h3>
+<p>I choose to work with ESLint because of recommendations from peers and the flexibility it gives you to</p>
+<h2>Configuration</h2>
+
+```
+{
+    "env": {
+        "browser": true,
+        "commonjs": true,
+        "es2021": true,
+        "node": true
+    },
+    "extends": [
+        "eslint:recommended",
+        "prettier"
+    ],
+    "parserOptions": {
+        "ecmaVersion": "latest"
+    },
+    "rules": {
+        "semi": ["error", "always"],
+        "quotes": ["off", "double"],
+        "indent": ["error", "tab"]
+    }
+}
+
+```
