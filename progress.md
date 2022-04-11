@@ -1,1 +1,2 @@
 # Progress
+<p>Throughout out the project i learned various new things that I will definitely carry with me in the future. The most important things were <Strong>NodeJS MongoDB and Mongoose</Strong> I also learned how git properly works and the possibilities you can do with it. I will definitely be diving deeper in NodeJS.</p>
