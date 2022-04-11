@@ -16,10 +16,9 @@
 ## Client-side
 * [Progressive enhancement](https://github.com/Zephelion/Project-Tech/wiki/Progressive-enhancement)
 * [API](https://github.com/Zephelion/Project-Tech/wiki/API)
-* [CSS](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [CSS](https://github.com/Zephelion/Project-Tech/wiki/Css)
 
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
 * [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
 * [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
