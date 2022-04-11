@@ -14,8 +14,10 @@
 * [Templating engine](https://github.com/Zephelion/Project-Tech/wiki/templating)
 * [Database structure](https://github.com/Zephelion/Project-Tech/wiki/database#database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [Progressive enhancement](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [API](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [CSS](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
