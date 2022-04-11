@@ -69,3 +69,4 @@ The above code is a simple way to get users from your database
             console.log(doc);
 	});
 ```
+<p>The above example returns all user whose age are 21.</p>
