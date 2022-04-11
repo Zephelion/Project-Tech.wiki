@@ -11,6 +11,7 @@ For example, you might want to have components such as body, navigation, footer,
 </p>
 <p>For building the application I researched 3 popular templating engine pug, express-handlebars, ejs</p>
 <h2>Syntax</h2>
+<p>I decided to compare the syntax and choose which one is my favorite</p>
 
 <h3>Ejs</h3>
 
@@ -19,6 +20,8 @@ For example, you might want to have components such as body, navigation, footer,
         <h2><%= user.name %></h2>
     <% } %>
 ```
+
+<p>The syntax looks kinda unclear to me but it was a top contender</p>
 
 <h3>Express-handlebars</h3>
 
@@ -30,6 +33,8 @@ For example, you might want to have components such as body, navigation, footer,
         </div>
     {{/each}}
 ```
+
+<p>Clear syntax and works well with express</p>
 
 <h3>Pug</h3>
 
@@ -51,3 +56,11 @@ html(lang="en")
         Pug is a terse and simple templating language with a
         strong focus on performance and powerful features.
 ```
+
+<h2>Decision</h2>
+<p>Express-handlebars ended up being the one I used for building the application. The reason for this is because</p>
+<ul>
+    <li>Logic-less templates do a great job of forcing you to separate presentation from logic.</li>
+    <li>Clean syntax leads to templates that are easy to build, read, and maintain.</li>
+    <li>Compiled rather than interpreted templates.</li>
+</ul>
