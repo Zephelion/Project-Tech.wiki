@@ -15,7 +15,7 @@
 * [Database structure](https://github.com/Zephelion/Project-Tech/wiki/database#database)
 ## Client-side
 * [Progressive enhancement](https://github.com/Zephelion/Project-Tech/wiki/Progressive-enhancement)
-* [API](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [API](https://github.com/Zephelion/Project-Tech/wiki/API)
 * [CSS](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
 
 
