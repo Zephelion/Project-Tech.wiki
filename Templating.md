@@ -58,7 +58,7 @@ html(lang="en")
 ```
 
 <h2>Decision</h2>
-<p>Express-handlebars ended up being the one I used for building the application. The reason for this is because</p>
+<p><strong>Express-handlebars</strong> ended up being the one I used for building the application. The reason for this is because</p>
 <ul>
     <li>Logic-less templates do a great job of forcing you to separate presentation from logic.</li>
     <li>Clean syntax leads to templates that are easy to build, read, and maintain.</li>
