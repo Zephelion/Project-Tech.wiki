@@ -1,5 +1,5 @@
 <h2>List of IDE</h2>
-<p>Before starting to actually build the application i looked at IDES to pinpoint which IDE is best suited for this project. I listed the chose IDE below and placed my favorite one at the top</p>
+<p>Before starting to actually build the application i looked at IDEs to pinpoint which IDE is best suited for this project. I listed the chosen IDE below and placed my favorite one at the top</p>
 <ol>
     <li>Visual studio code:+1:</li>
     <li>Sublime Text:+1:</li>
@@ -10,7 +10,7 @@
 <p align="center">
     <img align="center" src="images/sublime.png" width="300">
 </p>
-<p>This was one of the first IDES i used when startig program sublime has a nice colorfull look and its easy to bug in the only issue i have with sublime is that git integration can be glitchy sometimes</p>
+<p>This was one of the first IDES i used when starting program sublime has a nice colorful look and its easy to bug in the only issue i have with sublime is that git integration can be glitchy sometimes</p>
 <h3>Pros:white_check_mark:</h3>
 <ul>
     <li>nice color coding</li>
