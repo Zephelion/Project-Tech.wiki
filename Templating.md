@@ -4,8 +4,8 @@ For example, you might want to have components such as body, navigation, footer,
 
 <h2>Templating engines</h2>
 <p align="center">
-    <img src="images/pug.png">
-    <img src="images/handlebars.png">
-    <img src="images/ejs.jpeg">
+    <img src="images/pug.png" width="300">
+    <img src="images/handlebars.png" width="300">
+    <img src="images/ejs.jpeg" width="300">
 </p>
 <p>For building the application I researched 3 popular templating engine pug, express-handlebars, ejs</p>
