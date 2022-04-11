@@ -21,6 +21,7 @@ For example, you might want to have components such as body, navigation, footer,
 ```
 
 <h3>Express-handlebars</h3>
+
 ```
     {{#each users}}
         <div class="user">
