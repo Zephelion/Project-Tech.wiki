@@ -18,3 +18,54 @@
 <p align="center">
     <img src="images/collection.png">
 </p>
+<h2>Mongoose</h2>
+<p align="center">
+    <img src="images/mongoose.jpg">
+</p>
+<p>Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. Mongoose supports both promises and callbacks.</p>
+<h3>Defining models</h3>
+<p>What makes mongoose so good is that it provides you an easy way to model your application through schemas.</p>
+
+```
+    const userSchema = new mongoose.Schema({
+
+	firstname:{
+		type:String,
+		required:true,
+	},
+	lastname:{
+		type:String,
+		required:true
+	},
+	age:{
+		type:String,
+		required:true
+	},
+	email:{
+		type:String,
+		required:true
+	},
+	password:{
+		type:String,
+		required:true
+	}
+});
+```
+<p>I created a example user model in the above code. Models also have a few methods you can use to retrieve data</p>
+
+```
+User.find()
+```
+
+The above code is a simple way to get users from your database
+
+<h3>Example 2</h3>
+<p>Mongoose also gives you the freedom to filter on certain fields</p>
+
+```
+    const age = '21';
+
+        User.find({age: age}, function(err,doc){
+            console.log(doc);
+	});
+```
